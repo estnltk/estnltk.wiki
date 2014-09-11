@@ -4,7 +4,7 @@ We decided to store the text in a [JSON](http://en.wikipedia.org/wiki/JSON)-styl
 
 ## Text representation
 
-We represent everything that is related to the text in the documents using following attributes:
+We represent everything that is related to the text in the documents as a node using following attributes:
 
 1. ```text``` - the plain text version as it was in the original
 2. ```start``` - the absolute start index, where ```text``` is in the original document.
