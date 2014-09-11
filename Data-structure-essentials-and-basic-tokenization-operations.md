@@ -1,18 +1,3 @@
-# Introduction
-There are numerous ways to represent text data. For example, here is the Wikipedia introduction for Estonia:
-
-_Eesti Vabariik on riik Põhja-Euroopas. Eesti piirneb põhjas üle Soome lahe Soome Vabariigiga, läänes üle Läänemere Rootsi Kuningriigiga, lõunas Läti Vabariigiga ja idas Venemaa Föderatsiooniga. Eesti pindala on tänapäeval 45 227 ruutkilomeetrit, Teise maailmasõja eel oli see praegusest suurem. Kaugemas ajaloos oli nüüdne Eesti Vabariigi territoorium üks osa Liivimaa territooriumist ning kuulus osaliselt või täielikult Taani, Rootsi, Saksa ja Vene riikide koosseisu._
-
-What, if in addition to plain text, we need to store annotations about paragraphs and sentences in the text? One option is to XML-style tags:
-
-```<paragraph><sentence>```_Eesti Vabariik on riik Põhja-Euroopas._```</sentence>``` ```<sentence>```_Eesti piirneb põhjas üle Soome lahe Soome Vabariigiga, läänes üle Läänemere Rootsi Kuningriigiga, lõunas Läti Vabariigiga ja idas Venemaa Föderatsiooniga._```</sentence>``` ... ```</paragraph>```
-
-This is very nice representation, but it falls short if we need to store information that is more complex such as multiple lemmas and pos tags for nonunified sentences. Consider sentence _Mees on mees_ ("Man in the honey" or "Man is a man"). We could try to store this information as XML attributes:
-
-```<sentence><word lemmas="mees, mesi" cases="nominative, inessive">```_Mees_```</word>``` ```<word lemmas="ole">```_on_```</word><word lemmas="mees, mesi" cases="nominative, inessive">```_mees._```</word></sentence>```
-
-But this could get messy when we need even more complicated and hierarchical data. Second option is to have separate indexes and storage for additional data. But it would be hard to maintain these, especially, if we would store them in separate files.
-
 # JSON-style data structure
 
 We decided to store the text in a JSON-style data structure, that is basically a composition of dictionaries and lists. The main advantage is that JSON is in nature hierarchial like text that is composed of paragraphs, sentences and words. But JSON also has lists, which can be used to store, for example, multiple morphological analysis variants for the same word.
