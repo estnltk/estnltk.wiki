@@ -64,3 +64,7 @@ As an example, here is JSON version of sentence _Eesti Vabariik on riik Põhja-E
             'start': 23,
             'text': u'P\xf5hja-Euroopas.'}
 ```
+
+We see that the ```start``` and ```end``` positions for the sentence are 0 and 38 respectively. As it is the root element, 0 is the start and the text length 38 is the end.
+
+**Important** thing now is that we use ```words``` attribute to store the words as a list. This is what we always use by default.
