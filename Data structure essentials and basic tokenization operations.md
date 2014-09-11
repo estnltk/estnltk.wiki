@@ -1,6 +1,6 @@
 # JSON-style data structure
 
-We decided to store the text in a JSON-style data structure, that is basically a composition of dictionaries and lists. The main advantage is that JSON is in nature hierarchial like text that is composed of paragraphs, sentences and words. But JSON also has lists, which can be used to store, for example, multiple morphological analysis variants for the same word.
+We decided to store the text in a [JSON](http://en.wikipedia.org/wiki/JSON)-style data structure, that is basically a composition of dictionaries and lists. The main advantage is that JSON is in nature hierarchial like text that is composed of paragraphs, sentences and words. But JSON also has lists, which can be used to store, for example, multiple morphological analysis variants for the same word.
 
 ## Text representation
 
