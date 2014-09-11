@@ -15,7 +15,7 @@ To achieve these tasks in a seamless manner, we use JSON dataformat (lists and d
 
 # Tutorials
 
-1. Data structure essentials and basic tokenization operations.
+1. [Data structure essentials and basic tokenization operations.](https://github.com/tpetmanson/estnltk/wiki/Data-structure-essentials-and-basic-tokenization-operations)
 2. POS-tagging and morphological analysis.
 3. Querying the data structure with JSONPath library.
 4. Named entity recognition.
@@ -24,4 +24,3 @@ To achieve these tasks in a seamless manner, we use JSON dataformat (lists and d
 7. Working with MongoDB databases.
 8. Using Estonian Wordnet.
 9. Fact extraction.
-
