@@ -1,5 +1,4 @@
-# Data structure essentials and basic tokenization operations
-## Introduction
+# Introduction
 There are numerous ways to represent text data. For example, here is the Wikipedia introduction for Estonia:
 
 _Eesti Vabariik on riik Põhja-Euroopas. Eesti piirneb põhjas üle Soome lahe Soome Vabariigiga, läänes üle Läänemere Rootsi Kuningriigiga, lõunas Läti Vabariigiga ja idas Venemaa Föderatsiooniga. Eesti pindala on tänapäeval 45 227 ruutkilomeetrit, Teise maailmasõja eel oli see praegusest suurem. Kaugemas ajaloos oli nüüdne Eesti Vabariigi territoorium üks osa Liivimaa territooriumist ning kuulus osaliselt või täielikult Taani, Rootsi, Saksa ja Vene riikide koosseisu._
@@ -14,11 +13,11 @@ This is very nice representation, but it falls short if we need to store informa
 
 But this could get messy when we need even more complicated and hierarchical data. Second option is to have separate indexes and storage for additional data. But it would be hard to maintain these, especially, if we would store them in separate files.
 
-## JSON-style data structure
+# JSON-style data structure
 
 We decided to store the text in a JSON-style data structure, that is basically a composition of dictionaries and lists. The main advantage is that JSON is in nature hierarchial like text that is composed of paragraphs, sentences and words. But JSON also has lists, which can be used to store, for example, multiple morphological analysis variants for the same word.
 
-### Text representation
+## Text representation
 
 We represent everything that is related to the text in the documents using following attributes:
 
@@ -69,7 +68,7 @@ We see that the ```start``` and ```end``` positions for the sentence are 0 and 3
 
 **Important** thing now is that we use ```words``` attribute to store the words as a list. This is what we always use by default.
 
-### Importing plain text data.
+## Importing plain text data.
 
 Estnltk has ```PlainTextDocumentImporter``` class, which can be used to transform plain text documents to JSON format documents. The tokenization assumes that paragraphs are separated by one or more newlines by appying [NLTK](http://www.nltk.org/) [StringTokenizer](http://www.nltk.org/api/nltk.tokenize.html#nltk.tokenize.api.StringTokenizer). The sentences are tokenized using [PunktSentenceTokenizer](http://www.nltk.org/api/nltk.tokenize.html#nltk.tokenize.punkt.PunktSentenceTokenizer) for Estonian language. The words are tokenized by [PunktWordTokenizer](http://www.nltk.org/api/nltk.tokenize.html#nltk.tokenize.punkt.PunktWordTokenizer) instance.
 
