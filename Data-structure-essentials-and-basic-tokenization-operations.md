@@ -68,3 +68,33 @@ As an example, here is JSON version of sentence _Eesti Vabariik on riik Põhja-E
 We see that the ```start``` and ```end``` positions for the sentence are 0 and 38 respectively. As it is the root element, 0 is the start and the text length 38 is the end.
 
 **Important** thing now is that we use ```words``` attribute to store the words as a list. This is what we always use by default.
+
+### Importing plain text data.
+
+Estnltk has ```PlainTextDocumentImporter``` class, which can be used to transform plain text documents to JSON format documents. The tokenization assumes that paragraphs are separated by one or more newlines by appying [NLTK](http://www.nltk.org/) [StringTokenizer](http://www.nltk.org/api/nltk.tokenize.html#nltk.tokenize.api.StringTokenizer). The sentences are tokenized using [PunktSentenceTokenizer](http://www.nltk.org/api/nltk.tokenize.html#nltk.tokenize.punkt.PunktSentenceTokenizer) for Estonian language. The words are tokenized by [PunktWordTokenizer](http://www.nltk.org/api/nltk.tokenize.html#nltk.tokenize.punkt.PunktWordTokenizer) instance.
+
+To initiate an improter, use following code. Note that Estnltk assumes always the input be in ```unicode``` for Python 2.x versions and ``str`` for Python 3.x versions.
+```
+from estnltk import PlainTextDocumentImporter
+importer = PlainTextDocumentImporter()
+```
+
+The ```PlainTextDocumentImporter``` implements ```___call___``` method, so the instances can be used as functions:
+
+```
+json_document = importer(plaintext_document)
+```
+
+You can nest the resulting JSON documents in any way you want. You might store a full corpus as a list of documents, a list of subcorpora etc. The Estnltk module is designed so you could most of the time ignore the structure of the corpus as it uses [jsonpath-rw](https://pypi.python.org/pypi/jsonpath-rw) queries to find relevant portions of information in the corpus. The main exception is not to reuse attribute names that are reserved to denote certain information such as **words** attribute to denote sentence words.
+
+### Using custom tokenizers.
+
+The ```PlainTextDocumentImporter``` class can initiated with keyword arguments to override default tokenization options. The available parameters are
+        
+* paragraph_tokenizer: http://www.nltk.org/api/nltk.tokenize.html#nltk.tokenize.api.StringTokenizer
+     Tokenizer used to create paragraphs.
+* sentence_tokenizer: http://www.nltk.org/api/nltk.tokenize.html#nltk.tokenize.api.StringTokenizer
+     Tokenizer used to create sentences.
+* word_tokenizer: http://www.nltk.org/api/nltk.tokenize.html#nltk.tokenize.api.StringTokenizer
+     Tokenizer used to create words.
+
