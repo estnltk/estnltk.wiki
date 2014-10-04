@@ -15,9 +15,14 @@ Given API is on most parts in conformance with [NLTK WordNet's API](http://www.n
  * No information on Information Content
 
 ## Usage
-Before anything else, let's import the module:
+Before anything else, let's import the module.
 
 `import wn`
 
-The most common use for the API is to query synsets. Synsets can be queried in several ways. The easiest way is to query all the synsets which match some conditions. For that we can either use 
-`wn.all_synsets()` which returns all the synsets there are.
+The most common use for the API is to query synsets. Synsets can be queried in several ways. The easiest way is to query all the synsets which match some conditions. For that we can either use
+
+`wn.all_synsets()`
+
+which returns all the synsets there are or
+
+`wn.all_synsets(pos=wn.ADV)`.
