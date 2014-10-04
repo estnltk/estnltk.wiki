@@ -7,5 +7,9 @@ Estonian WordNet contains synsets with different types of part-of-speech: adverb
 
 ## Resemblance
 Given API is on most parts in conformance with [NLTK WordNet's API](http://www.nltk.org/howto/wordnet.html). However, there are some differences due to different structure of the WordNets.
-* No relations between lemma classes
-  * Reason: in Estonian WordNet, relations are only between synsets.
+* Lemma classes' relations return empty sets.
+ * Reason: In Estonian WordNet relations are only between synsets.
+* No verb frames
+ * Reason: No information on verb frames.
+* Only path, Leacock-Chodorow and Wu-Palmer similarities
+ * No information on Information Content
