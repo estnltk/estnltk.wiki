@@ -7,5 +7,5 @@ Estonian WordNet contains 4 types of part-of-speech: adverbs, adjectives, verbs 
 
 ## Resemblance
 Given API is on most parts in conformance with [NLTK WordNet's API](http://www.nltk.org/howto/wordnet.html). However, there are some differences due to different structure of the WordNets.
-* missing Lemma class
-  * reason:
+* Missing Lemma class
+  * Reason: in Estonian WordNet, lemmas are already used to query synsets and there are no relations between lemmas.
