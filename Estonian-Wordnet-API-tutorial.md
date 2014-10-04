@@ -25,4 +25,6 @@ The most common use for the API is to query synsets. Synsets can be queried in s
 
 which returns all the synsets there are or
 
-`wn.all_synsets(pos=wn.ADV)`.
+`wn.all_synsets(pos=wn.ADV)`
+
+which returns all the synset of which part of speech is "adverb".
