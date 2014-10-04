@@ -27,4 +27,7 @@ which returns all the synsets there are or
 
 `wn.all_synsets(pos=wn.ADV)`
 
-which returns all the synset of which part of speech is "adverb".
+which returns all the synset of which part of speech is "adverb". We can also query synsets by providing a lemma and a part of speech using
+
+`>>> wn.synsets("koer",pos=wn.NOUN)`
+`[Synset('koer.n.01'), Synset('kaak.n.01')]`
