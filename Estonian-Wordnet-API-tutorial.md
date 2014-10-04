@@ -8,8 +8,14 @@ Estonian WordNet contains synsets with different types of part-of-speech: adverb
 ## Resemblance
 Given API is on most parts in conformance with [NLTK WordNet's API](http://www.nltk.org/howto/wordnet.html). However, there are some differences due to different structure of the WordNets.
 * Lemma classes' relations return empty sets.
- * Reason: In Estonian WordNet relations are only between synsets.
+ * Reason: In Estonian WordNet relations  are only between synsets.
 * No verb frames
  * Reason: No information on verb frames.
 * Only path, Leacock-Chodorow and Wu-Palmer similarities
  * No information on Information Content
+
+## Usage
+Before anything else, let's import the module:
+`import wn`
+The most common use for the API is to query synsets. Synsets can be queried in several ways. The easiest way is to query all the synsets which match some conditions. For that we can either use 
+`wn.all_synsets()` which returns all the synsets there are.
