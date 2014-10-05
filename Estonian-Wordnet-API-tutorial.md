@@ -50,14 +50,14 @@ The API allows to query synset's details. For example, we can retrieve name and 
 >>> synset.name
 'king.n.01'
 >>> synset.pos
-"n"
+'n'
 ```
 
 We can also query definition and examples.
 
 ```python
 >>> synset.definition()
-jalalaba kattev kontsaga jalats, mis ei ulatu pahkluust kõrgemale
+'jalalaba kattev kontsaga jalats, mis ei ulatu pahkluust kõrgemale'
 >>> synset.examples()
 [u'Jalad hakkasid katkistes kingades k\xfclmetama.']
 ```
