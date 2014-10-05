@@ -85,4 +85,13 @@ More specific relations can be queried with a universal method.
 #### Distances
 We can measure distance or similarity between two synsets in several ways. For calculating similarity, we provide path, Leacock-Chodorow and Wu-Palmer similarities.
 
+```python
+>>> target_synset = wn.synset('kinnas.n.01')
+>>> synset.path_similarity(target_synset)
+0.25
+>>> synset.lch_similarity(target_synset)
+1.8718021769
+>>> synset.wup_similarity(target_synset)
+0.8
+```
 There are 4 different part of speeches available in the Estonian WordNet: `wn.ADJ, wn.ADV, wn.VERB, wn.NOUN`.
