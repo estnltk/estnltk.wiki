@@ -38,3 +38,5 @@ By neglecting "pos", it matches once again all the synsets with "koer" as lemma.
 `>>> wn.synsets("koer")`
 
 `[Synset('koer.n.01'), Synset('kaak.n.01')]`
+
+There are 4 different part of speeches available in the Estonian WordNet: `wn.ADJ, wn.ADV, wn.VERB, wn.NOUN`.
