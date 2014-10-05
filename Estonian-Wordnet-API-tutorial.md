@@ -83,6 +83,6 @@ More specific relations can be queried with a universal method.
 ```
 
 #### Distances
-
+We can measure distance or similarity between two synsets in several ways. For calculating similarity, we provide path, Leacock-Chodorow and Wu-Palmer similarities.
 
 There are 4 different part of speeches available in the Estonian WordNet: `wn.ADJ, wn.ADV, wn.VERB, wn.NOUN`.
