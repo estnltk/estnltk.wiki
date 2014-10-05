@@ -31,6 +31,7 @@ which returns all the synsets there are or
 which returns all the synset of which part of speech is "adverb". We can also query synsets by providing a lemma and a part of speech using
 
 ```>>> wn.synsets("koer",pos=wn.VERB)
+
 []```
 
 By neglecting "pos", it matches once again all the synsets with "koer" as lemma.
