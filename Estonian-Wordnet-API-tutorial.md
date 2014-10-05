@@ -32,7 +32,8 @@ which returns all the synset of which part of speech is "adverb". We can also qu
 
 ```python
 wn.synsets("koer",pos=wn.VERB)
-[]```
+[]
+```
 
 By neglecting "pos", it matches once again all the synsets with "koer" as lemma.
 
