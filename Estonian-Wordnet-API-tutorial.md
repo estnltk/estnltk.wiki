@@ -53,6 +53,14 @@ The API allows to query synset's details. For example, we can retrieve name and 
 "n"
 ```
 
+We can also query definition and examples.
+
+```python
+>>> synset.definition()
+
+>>> synset.examples()
+[[u'Jalad hakkasid katkistes kingades k\xfclmetama.']]
+```
 #### Relations
 We can also query related synsets. There are relations, for which there are specific methods.
 
@@ -74,6 +82,7 @@ More specific relations can be queried with a universal method.
 [Synset('jäätisemüüja.n.01'), Synset('jäätisekauplus.n.01'), Synset('jäätisekampaania.n.01'), Synset('jäätisekohvik.n.01')]
 ```
 
+#### Distances
 
 
 There are 4 different part of speeches available in the Estonian WordNet: `wn.ADJ, wn.ADV, wn.VERB, wn.NOUN`.
