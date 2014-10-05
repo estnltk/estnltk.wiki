@@ -30,14 +30,21 @@ which returns all the synsets there are or
 
 which returns all the synset of which part of speech is "adverb". We can also query synsets by providing a lemma and a part of speech using
 
-`>>> wn.synsets("koer",pos=wn.VERB)`
-
-`[]`
+```>>> wn.synsets("koer",pos=wn.VERB)
+[]```
 
 By neglecting "pos", it matches once again all the synsets with "koer" as lemma.
 
-`>>> wn.synsets("koer")`
+```>>> wn.synsets("koer")
+[Synset('koer.n.01'), Synset('kaak.n.01')]```
 
-`[Synset('koer.n.01'), Synset('kaak.n.01')]`
+### Synset details
+The API allows to query synset's details. For example, we can retrieve name and pos.
+
+```>>> synset = wn.synset("king.n.01")
+>>> synset.name
+'king.n.01'
+>>>synset.pos
+"n"```
 
 There are 4 different part of speeches available in the Estonian WordNet: `wn.ADJ, wn.ADV, wn.VERB, wn.NOUN`.
