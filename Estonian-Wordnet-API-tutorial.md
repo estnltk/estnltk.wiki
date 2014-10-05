@@ -15,7 +15,8 @@ Given API is on most parts in conformance with [NLTK WordNet's API](http://www.n
  * No information on Information Content
 
 ## Side notes
-The following types of part of speech exist in Estonian WordNet: 
+
+#### Existing types of part of speech
 
 Part of speech | API equivalent
 --- | ---
@@ -25,7 +26,6 @@ Noun | wn.NOUN
 Verb | wn.VERB
 
 
-adverbs (wn.ADV), adjectives (wn.ADJ), verbs (wn.VERB) and nouns (wn.NOUN).
 
 ## Usage
 Before anything else, let's import the module.
