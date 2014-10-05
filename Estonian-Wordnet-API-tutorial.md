@@ -57,7 +57,7 @@ We can also query definition and examples.
 
 ```python
 >>> synset.definition()
-
+jalalaba kattev kontsaga jalats, mis ei ulatu pahkluust kõrgemale
 >>> synset.examples()
 [u'Jalad hakkasid katkistes kingades k\xfclmetama.']
 ```
