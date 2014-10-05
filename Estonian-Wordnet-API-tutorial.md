@@ -44,7 +44,7 @@ The API allows to query synset's details. For example, we can retrieve name and 
 ```>>> synset = wn.synset("king.n.01")
 >>> synset.name
 'king.n.01'
->>>synset.pos
+>>> synset.pos
 "n"```
 
 There are 4 different part of speeches available in the Estonian WordNet: `wn.ADJ, wn.ADV, wn.VERB, wn.NOUN`.
