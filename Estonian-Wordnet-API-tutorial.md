@@ -19,6 +19,7 @@ Before anything else, let's import the module.
 
 `import wn`
 
+### Synsets
 The most common use for the API is to query synsets. Synsets can be queried in several ways. The easiest way is to query all the synsets which match some conditions. For that we can either use
 
 `wn.all_synsets()`
