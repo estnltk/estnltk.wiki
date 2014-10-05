@@ -82,7 +82,7 @@ More specific relations can be queried with a universal method.
 [Synset('jäätisemüüja.n.01'), Synset('jäätisekauplus.n.01'), Synset('jäätisekampaania.n.01'), Synset('jäätisekohvik.n.01')]
 ```
 
-#### Distances
+#### Similarities
 We can measure distance or similarity between two synsets in several ways. For calculating similarity, we provide path, Leacock-Chodorow and Wu-Palmer similarities.
 
 ```python
