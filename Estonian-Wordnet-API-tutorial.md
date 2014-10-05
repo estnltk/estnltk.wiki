@@ -59,7 +59,7 @@ We can also query definition and examples.
 >>> synset.definition()
 
 >>> synset.examples()
-[[u'Jalad hakkasid katkistes kingades k\xfclmetama.']]
+[u'Jalad hakkasid katkistes kingades k\xfclmetama.']
 ```
 #### Relations
 We can also query related synsets. There are relations, for which there are specific methods.
