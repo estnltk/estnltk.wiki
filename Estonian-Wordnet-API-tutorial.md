@@ -94,4 +94,12 @@ We can measure distance or similarity between two synsets in several ways. For c
 >>> synset.wup_similarity(target_synset)
 0.8
 ```
+
+In addition, we can also find the closest common ancestor via hypernyms.
+
+```python
+>>> synset.lowest_common_hypernyms(target_synset)
+[Synset('kehakate.n.01')]
+```
+
 There are 4 different part of speeches available in the Estonian WordNet: `wn.ADJ, wn.ADV, wn.VERB, wn.NOUN`.
