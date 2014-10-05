@@ -66,4 +66,10 @@ We can also query related synsets. There are relations, for which there are spec
 []
 ```
 
+More specific relations can be queried with a universal method.
+
+```python
+>>> synset.get_related_synsets('fuzzynym')
+[Synset('jäätisemüüja.n.01'), Synset('jäätisekauplus.n.01'), Synset('jäätisekampaania.n.01'), Synset('jäätisekohvik.n.01')]
+```
 There are 4 different part of speeches available in the Estonian WordNet: `wn.ADJ, wn.ADV, wn.VERB, wn.NOUN`.
