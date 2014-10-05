@@ -25,6 +25,8 @@ Adjective | wn.ADJ
 Noun | wn.NOUN
 Verb | wn.VERB
 
+###### Existing relations
+
 
 
 ## Usage
