@@ -16,7 +16,7 @@ Given API is on most parts in conformance with [NLTK WordNet's API](http://www.n
 
 ## Side notes
 
-#### Existing types of part of speech
+##### Existing types of part of speech
 
 Part of speech | API equivalent
 --- | ---
