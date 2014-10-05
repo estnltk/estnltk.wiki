@@ -42,7 +42,7 @@ By neglecting "pos", it matches once again all the synsets with "koer" as lemma.
 [Synset('koer.n.01'), Synset('kaak.n.01')]
 ```
 
-### Synset details
+#### Details
 The API allows to query synset's details. For example, we can retrieve name and pos.
 
 ```python
@@ -53,6 +53,7 @@ The API allows to query synset's details. For example, we can retrieve name and 
 "n"
 ```
 
+#### Relations
 We can also query related synsets. There are relations, for which there are specific methods.
 
 ```python
@@ -72,4 +73,7 @@ More specific relations can be queried with a universal method.
 >>> synset.get_related_synsets('fuzzynym')
 [Synset('jäätisemüüja.n.01'), Synset('jäätisekauplus.n.01'), Synset('jäätisekampaania.n.01'), Synset('jäätisekohvik.n.01')]
 ```
+
+
+
 There are 4 different part of speeches available in the Estonian WordNet: `wn.ADJ, wn.ADV, wn.VERB, wn.NOUN`.
