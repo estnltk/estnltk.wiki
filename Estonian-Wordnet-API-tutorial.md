@@ -53,4 +53,17 @@ The API allows to query synset's details. For example, we can retrieve name and 
 "n"
 ```
 
+We can also query related synsets. There are relations, for which there are specific methods.
+
+```python
+>>> synset.hypernyms()
+[Synset('jalats.n.01')]
+>>> synset.hyponyms()
+[Synset('peoking.n.01'), Synset('rihmking.n.01'), Synset('lapseking.n.01')]
+>>> synset.meronyms()
+[]
+>>> synset.holonyms()
+[]
+```
+
 There are 4 different part of speeches available in the Estonian WordNet: `wn.ADJ, wn.ADV, wn.VERB, wn.NOUN`.
