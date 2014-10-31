@@ -19,7 +19,7 @@ The module contains some predefined alphabets that can be used:
     '\t\n\x0b\x0c\r '
     >>>
 
-There are also alphabets for Estonian and Russian (named respectively `ESTONIAN` and `RUSSIAN`) that additionally to lowercase and uppercase letters include also whitespace, digits and punctuation. There are also lowercase and uppercase variants containing just letters: `EST_ALPHA_LOWER`, `EST_ALPHA_UPPER`, `RUS_ALPHA_LOWER`, `RUS_ALPHA_UPPER`.
+There are also alphabets for Estonian and Russian (named respectively `ESTONIAN` and `RUSSIAN`) that include also whitespace, digits and punctuation. There are also lowercase and uppercase variants containing just letters: `EST_ALPHA_LOWER`, `EST_ALPHA_UPPER`, `RUS_ALPHA_LOWER`, `RUS_ALPHA_UPPER`.
 
 ## Basic usage
 
