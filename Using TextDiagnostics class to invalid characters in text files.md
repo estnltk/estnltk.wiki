@@ -23,7 +23,7 @@ There are also alphabets for Estonian and Russian (named respectively `ESTONIAN`
 
 ## Basic usage
 
-The default alphabet of the `TextDiagnostics` class is Estonian additionally containing whitespace, digits and punctuation. `is_valid(text)` method can be used to check, if the text contains only characters in the alphabet.
+The default alphabet of the `TextDiagnostics` class is Estonian additionally containing whitespace, digits and punctuation. `is_valid(text)` method can be used to check, if the text contains only allowed characters in the alphabet.
 
 
     >>> td = TextDiagnostics()
