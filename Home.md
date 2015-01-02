@@ -1,1 +1,1 @@
-Welcome to the estnltk wiki!
+[http://tpetmanson.github.io/estnltk/](http://tpetmanson.github.io/estnltk/)
