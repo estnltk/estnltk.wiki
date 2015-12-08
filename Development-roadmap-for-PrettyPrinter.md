@@ -29,7 +29,7 @@ The specification creates internal mapper functions that compute data for specif
 
 ## Visualisation core
 
-This layer takes in `Text` objects and output internal representation for text decorations. The internal representation consists of three tables `|id|start|end|`, `|id|span decorations|` and `|id1|id2| arc decoration|`.
+This layer takes in `Text` objects and output internal representation for text decorations. The internal representation consists of three tables: span table (`|id|start|end|`), span decoration table (`|id|span decorations|`) and arc decoration table (`|id1|id2| arc decoration|`).
 
 The internal representation must be conflict free:
 * Span ID-s in the span table are unique 
