@@ -1,1 +1,1 @@
-[http://tpetmanson.github.io/estnltk/](http://tpetmanson.github.io/estnltk/)
+[https://github.com/estnltk/estnltk/tree/main/tutorials](https://github.com/estnltk/estnltk/blob/main/tutorials/README.md)
